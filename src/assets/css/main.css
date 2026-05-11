@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../fonts/Quicksand-Regular.ttf') format('truetype');
+}
+
+body{
+    font-family: 'Quicksand';
+    font-size: 14px;
+    background-color: #dfe4ea;
+    min-width: 750px;
+}
